@@ -1,0 +1,263 @@
+{
+  "categories": [
+    "Groceries",
+    "Snacks",
+    "Prepared Food",
+    "Beverages",
+    "Dairy",
+    "Bakery",
+    "Condiments"
+  ],
+  "items": [
+    {
+      "id": "001",
+      "name": "Whole Wheat Bread",
+      "category": "Bakery",
+      "price": 3.99,
+      "brand": "Fresh Farms",
+      "size": "24 oz",
+      "tags": ["whole-grain", "healthy"],
+      "inStock": true
+    },
+    {
+      "id": "002",
+      "name": "Organic Eggs",
+      "category": "Dairy",
+      "price": 5.49,
+      "brand": "Happy Hens",
+      "size": "12 count",
+      "tags": ["organic", "protein"],
+      "inStock": true
+    },
+    {
+      "id": "003",
+      "name": "Whole Milk",
+      "category": "Dairy",
+      "price": 4.29,
+      "brand": "Dairy Fresh",
+      "size": "1 gallon",
+      "tags": ["dairy"],
+      "inStock": true
+    },
+    {
+      "id": "004",
+      "name": "Almond Milk",
+      "category": "Dairy",
+      "price": 4.99,
+      "brand": "Nutty Beverage Co",
+      "size": "64 oz",
+      "tags": ["vegan", "dairy-free", "healthy"],
+      "inStock": true
+    },
+    {
+      "id": "005",
+      "name": "Peanut Butter",
+      "category": "Condiments",
+      "price": 6.99,
+      "brand": "Nutty Spread",
+      "size": "18 oz",
+      "tags": ["protein", "spread"],
+      "inStock": true
+    },
+    {
+      "id": "006",
+      "name": "Strawberry Jam",
+      "category": "Condiments",
+      "price": 4.49,
+      "brand": "Berry Best",
+      "size": "12 oz",
+      "tags": ["sweet", "spread"],
+      "inStock": true
+    },
+    {
+      "id": "007",
+      "name": "Pasta",
+      "category": "Groceries",
+      "price": 2.99,
+      "brand": "Italian Kitchen",
+      "size": "16 oz",
+      "tags": ["italian", "carbs"],
+      "inStock": true
+    },
+    {
+      "id": "008",
+      "name": "Marinara Sauce",
+      "category": "Condiments",
+      "price": 3.99,
+      "brand": "Tomato Time",
+      "size": "24 oz",
+      "tags": ["italian", "sauce", "vegan"],
+      "inStock": true
+    },
+    {
+      "id": "009",
+      "name": "Parmesan Cheese",
+      "category": "Dairy",
+      "price": 7.99,
+      "brand": "Cheese Please",
+      "size": "8 oz",
+      "tags": ["cheese", "italian"],
+      "inStock": true
+    },
+    {
+      "id": "010",
+      "name": "Brown Rice",
+      "category": "Groceries",
+      "price": 4.99,
+      "brand": "Grain Goodness",
+      "size": "2 lbs",
+      "tags": ["whole-grain", "healthy", "vegan"],
+      "inStock": true
+    },
+    {
+      "id": "011",
+      "name": "Baby Carrots",
+      "category": "Groceries",
+      "price": 2.49,
+      "brand": "Fresh Farms",
+      "size": "1 lb",
+      "tags": ["vegetable", "healthy", "vegan"],
+      "inStock": true
+    },
+    {
+      "id": "012",
+      "name": "Broccoli",
+      "category": "Groceries",
+      "price": 3.29,
+      "brand": "Green Valley",
+      "size": "1 lb",
+      "tags": ["vegetable", "healthy", "vegan"],
+      "inStock": true
+    },
+    {
+      "id": "013",
+      "name": "Chicken Breast",
+      "category": "Groceries",
+      "price": 9.99,
+      "brand": "Farm Fresh Poultry",
+      "size": "1 lb",
+      "tags": ["protein", "meat"],
+      "inStock": true
+    },
+    {
+      "id": "014",
+      "name": "Potato Chips",
+      "category": "Snacks",
+      "price": 3.49,
+      "brand": "Crispy Crunch",
+      "size": "10 oz",
+      "tags": ["salty", "snack"],
+      "inStock": true
+    },
+    {
+      "id": "015",
+      "name": "Chocolate Chip Cookies",
+      "category": "Snacks",
+      "price": 4.99,
+      "brand": "Sweet Treats",
+      "size": "12 oz",
+      "tags": ["sweet", "snack"],
+      "inStock": true
+    },
+    {
+      "id": "016",
+      "name": "Granola Bars",
+      "category": "Snacks",
+      "price": 5.49,
+      "brand": "Healthy Bites",
+      "size": "10 count",
+      "tags": ["healthy", "snack", "whole-grain"],
+      "inStock": true
+    },
+    {
+      "id": "017",
+      "name": "Orange Juice",
+      "category": "Beverages",
+      "price": 5.99,
+      "brand": "Fresh Squeeze",
+      "size": "64 oz",
+      "tags": ["juice", "vitamin-c"],
+      "inStock": true
+    },
+    {
+      "id": "018",
+      "name": "Coffee Beans",
+      "category": "Beverages",
+      "price": 12.99,
+      "brand": "Morning Brew",
+      "size": "12 oz",
+      "tags": ["coffee", "beverage"],
+      "inStock": true
+    },
+    {
+      "id": "019",
+      "name": "Green Tea",
+      "category": "Beverages",
+      "price": 6.99,
+      "brand": "Tea Time",
+      "size": "20 bags",
+      "tags": ["tea", "healthy", "vegan"],
+      "inStock": true
+    },
+    {
+      "id": "020",
+      "name": "Frozen Pizza",
+      "category": "Prepared Food",
+      "price": 7.99,
+      "brand": "Quick Meal",
+      "size": "16 oz",
+      "tags": ["frozen", "quick-meal"],
+      "inStock": true
+    },
+    {
+      "id": "021",
+      "name": "Caesar Salad Kit",
+      "category": "Prepared Food",
+      "price": 5.99,
+      "brand": "Fresh Salads",
+      "size": "12 oz",
+      "tags": ["salad", "ready-to-eat", "healthy"],
+      "inStock": true
+    },
+    {
+      "id": "022",
+      "name": "Bananas",
+      "category": "Groceries",
+      "price": 1.99,
+      "brand": "Tropical Fresh",
+      "size": "1 lb",
+      "tags": ["fruit", "healthy", "vegan"],
+      "inStock": true
+    },
+    {
+      "id": "023",
+      "name": "Apples",
+      "category": "Groceries",
+      "price": 3.99,
+      "brand": "Orchard Best",
+      "size": "3 lbs",
+      "tags": ["fruit", "healthy", "vegan"],
+      "inStock": true
+    },
+    {
+      "id": "024",
+      "name": "Greek Yogurt",
+      "category": "Dairy",
+      "price": 4.99,
+      "brand": "Protein Plus",
+      "size": "32 oz",
+      "tags": ["protein", "healthy", "dairy"],
+      "inStock": true
+    },
+    {
+      "id": "025",
+      "name": "Hummus",
+      "category": "Condiments",
+      "price": 4.49,
+      "brand": "Mediterranean Delights",
+      "size": "10 oz",
+      "tags": ["vegan", "healthy", "dip"],
+      "inStock": true
+    }
+  ]
+}

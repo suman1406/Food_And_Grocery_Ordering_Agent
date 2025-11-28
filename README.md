@@ -1,214 +1,341 @@
-# AI Voice Agents Challenge - Starter Repository
+# 🛒 FreshCart Voice Assistant
 
-Welcome to the **AI Voice Agents Challenge** by [murf.ai](https://murf.ai)!
+> **Day 7 - Murf AI Voice Agent Challenge**  
+> An intelligent voice-powered grocery and food ordering system built with LiveKit Agents
 
-## About the Challenge
-
-We just launched **Murf Falcon** – the consistently fastest TTS API, and you're going to be among the first to test it out in ways never thought before!
-
-**Build 10 AI Voice Agents over the course of 10 Days** along with help from our devs and the community champs, and win rewards!
-
-### How It Works
-
-- One task to be provided everyday along with a GitHub repo for reference
-- Build a voice agent with specific personas and skills
-- Post on GitHub and share with the world on LinkedIn!
-
-## Repository Structure
-
-This is a **monorepo** that contains both the backend and frontend for building voice agent applications. It's designed to be your starting point for each day's challenge task.
-
-```
-falcon-tdova-nov25-livekit/
-├── backend/          # LiveKit Agents backend with Murf Falcon TTS
-├── frontend/         # React/Next.js frontend for voice interaction
-├── start_app.sh      # Convenience script to start all services
-└── README.md         # This file
-```
-
-### Backend
-
-The backend is based on [LiveKit's agent-starter-python](https://github.com/livekit-examples/agent-starter-python) with modifications to integrate **Murf Falcon TTS** for ultra-fast, high-quality voice synthesis.
-
-**Features:**
-
-- Complete voice AI agent framework using LiveKit Agents
-- Murf Falcon TTS integration for fastest text-to-speech
-- LiveKit Turn Detector for contextually-aware speaker detection
-- Background voice cancellation
-- Integrated metrics and logging
-- Complete test suite with evaluation framework
-- Production-ready Dockerfile
-
-[→ Backend Documentation](./backend/README.md)
-
-### Frontend
-
-The frontend is based on [LiveKit's agent-starter-react](https://github.com/livekit-examples/agent-starter-react), providing a modern, beautiful UI for interacting with your voice agents.
-
-**Features:**
-
-- Real-time voice interaction with LiveKit Agents
-- Camera video streaming support
-- Screen sharing capabilities
-- Audio visualization and level monitoring
-- Light/dark theme switching
-- Highly customizable branding and UI
-
-[→ Frontend Documentation](./frontend/README.md)
-
-## Quick Start
-
-### Prerequisites
-
-Make sure you have the following installed:
-
-- Python 3.9+ with [uv](https://docs.astral.sh/uv/) package manager
-- Node.js 18+ with pnpm
-- [LiveKit CLI](https://docs.livekit.io/home/cli/cli-setup) (optional but recommended)
-- [LiveKit Server](https://docs.livekit.io/home/self-hosting/local/) for local development
-
-### 1. Clone the Repository
-
-```bash
-git clone <your-repo-url>
-cd falcon-tdova-nov25-livekit
-```
-
-### 2. Backend Setup
-
-```bash
-cd backend
-
-# Install dependencies
-uv sync
-
-# Copy environment file and configure
-cp .env.example .env.local
-
-# Edit .env.local with your credentials:
-# - LIVEKIT_URL
-# - LIVEKIT_API_KEY
-# - LIVEKIT_API_SECRET
-# - MURF_API_KEY (for Falcon TTS)
-# - GOOGLE_API_KEY (for Gemini LLM)
-# - DEEPGRAM_API_KEY (for Deepgram STT)
-
-# Download required models
-uv run python src/agent.py download-files
-```
-
-For LiveKit Cloud users, you can automatically populate credentials:
-
-```bash
-lk cloud auth
-lk app env -w -d .env.local
-```
-
-### 3. Frontend Setup
-
-```bash
-cd frontend
-
-# Install dependencies
-pnpm install
-
-# Copy environment file and configure
-cp .env.example .env.local
-
-# Edit .env.local with the same LiveKit credentials
-```
-
-### 4. Run the Application
-
-#### Install livekit server
-
-```bash
-brew install livekit
-```
-
-You have two options:
-
-#### Option A: Use the convenience script (runs everything)
-
-```bash
-# From the root directory
-chmod +x start_app.sh
-./start_app.sh
-```
-
-This will start:
-
-- LiveKit Server (in dev mode)
-- Backend agent (listening for connections)
-- Frontend app (at http://localhost:3000)
-
-#### Option B: Run services individually
-
-```bash
-# Terminal 1 - LiveKit Server
-livekit-server --dev
-
-# Terminal 2 - Backend Agent
-cd backend
-uv run python src/agent.py dev
-
-# Terminal 3 - Frontend
-cd frontend
-pnpm dev
-```
-
-Then open http://localhost:3000 in your browser!
-
-## Daily Challenge Tasks
-
-Each day, you'll receive a new task that builds upon your voice agent. The tasks will help you:
-
-- Implement different personas and conversation styles
-- Add custom tools and capabilities
-- Integrate with external APIs
-- Build domain-specific agents (customer service, tutoring, etc.)
-- Optimize performance and user experience
-
-**Stay tuned for daily task announcements!**
-
-## Documentation & Resources
-
-- [Murf Falcon TTS Documentation](https://murf.ai/api/docs/text-to-speech/streaming)
-- [LiveKit Agents Documentation](https://docs.livekit.io/agents)
-- [Original Backend Template](https://github.com/livekit-examples/agent-starter-python)
-- [Original Frontend Template](https://github.com/livekit-examples/agent-starter-react)
-
-## Testing
-
-The backend includes a comprehensive test suite:
-
-```bash
-cd backend
-uv run pytest
-```
-
-Learn more about testing voice agents in the [LiveKit testing documentation](https://docs.livekit.io/agents/build/testing/).
-
-## Contributing & Community
-
-This is a challenge repository, but we encourage collaboration and knowledge sharing!
-
-- Share your solutions and learnings on GitHub
-- Post about your progress on LinkedIn
-- Join the [LiveKit Community Slack](https://livekit.io/join-slack)
-- Connect with other challenge participants
-
-## License
-
-This project is based on MIT-licensed templates from LiveKit and includes integration with Murf Falcon. See individual LICENSE files in backend and frontend directories for details.
-
-## Have Fun!
-
-Remember, the goal is to learn, experiment, and build amazing voice AI agents. Don't hesitate to be creative and push the boundaries of what's possible with Murf Falcon and LiveKit!
-
-Good luck with the challenge!
+![FreshCart](https://img.shields.io/badge/Voice_AI-FreshCart-10b981)
+![LiveKit](https://img.shields.io/badge/LiveKit-Agents-blue)
+![Murf](https://img.shields.io/badge/TTS-Murf_Falcon-orange)
 
 ---
 
-Built for the AI Voice Agents Challenge by murf.ai
+## 🎯 Overview
+
+**FreshCart** is a production-ready voice shopping assistant that enables users to order groceries and food through natural conversation. Simply speak what you need, and the AI handles cart management, recipe suggestions, and order tracking.
+
+### Key Capabilities
+
+- 🗣️ **Natural Voice Ordering** - Speak naturally to add, remove, and manage items
+- 🧺 **Smart Cart Management** - Track quantities, prices, and totals in real-time
+- 🍝 **Recipe Intelligence** - "Get ingredients for pasta" adds everything automatically
+- 📦 **Order Tracking** - Real-time status updates from received to delivered
+- 🔄 **Smart Reordering** - Easily repeat previous orders
+- 🔍 **Product Discovery** - Search by name, category, or dietary preferences
+
+---
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- **LiveKit Server** (installed and in PATH)
+- **Python 3.12+** with `uv` package manager
+- **Node.js 18+** with `pnpm`
+
+### Installation
+
+1. **Start LiveKit Server**
+   ```bash
+   livekit-server --dev --bind 127.0.0.1 --port 7880
+   ```
+
+2. **Start Backend Agent**
+   ```bash
+   cd backend
+   uv run python src/agent.py dev
+   ```
+
+3. **Start Frontend**
+   ```bash
+   cd frontend
+   pnpm install  # First time only
+   pnpm dev
+   ```
+
+4. **Access Application**
+   - Navigate to `http://localhost:3000`
+   - Click "Start Shopping"
+   - Grant microphone access
+   - Start shopping with your voice!
+
+---
+
+## 💬 Example Conversations
+
+### Basic Shopping
+```
+You: "Hi, I need some groceries"
+FreshCart: "Welcome to FreshCart! What would you like to order?"
+
+You: "Add 2 cartons of milk and a loaf of bread"
+FreshCart: "Added 2 Whole Milk and 1 Whole Wheat Bread. Cart total: $12.27"
+```
+
+### Recipe-Based Shopping
+```
+You: "I need ingredients for a peanut butter sandwich"
+FreshCart: "Great! I've added everything you need: Whole Wheat Bread, Peanut Butter. 
+Your cart total is now $10.98"
+```
+
+### Smart Search
+```
+You: "Show me vegan snacks"
+FreshCart: "Found 5 products: Granola Bars, Hummus, Brown Rice, Bananas, Apples..."
+
+You: "Add the hummus and granola bars"
+FreshCart: "Added 1 Hummus and 1 Granola Bars. Cart total: $9.98"
+```
+
+### Order Management
+```
+You: "Place my order, name is John Doe, address is 123 Main St"
+FreshCart: "Perfect! Your order #ORD20251128143045 has been placed!
+Total: $32.45. Status: Order received and being processed."
+
+You: "Where is my order?"
+FreshCart: "Order #ORD20251128143045 - Your order is being prepared. Total: $32.45"
+```
+
+---
+
+## 🏗️ Architecture
+
+### Backend (Python + LiveKit Agents)
+
+**12 Functional Tools:**
+- `add_to_cart` - Add items with quantities
+- `remove_from_cart` - Remove specific items
+- `update_quantity` - Modify item quantities
+- `view_cart` - Display cart contents and total
+- `clear_cart` - Empty the cart
+- `search_products` - Search by name, category, or tags
+- `add_ingredients_for_recipe` - Bundle recipe ingredients
+- `place_order` - Finalize and save order
+- `get_order_status` - Check order status  
+- `view_order_history` - Browse past orders
+- `reorder_previous` - Recreate previous orders
+
+**Voice Pipeline:**
+- **STT:** Deepgram Nova-3 (speech-to-text)
+- **LLM:** Google Gemini 2.5 Flash (intelligence)
+- **TTS:** Murf Falcon (voice synthesis)
+- **Framework:** LiveKit Agents
+
+### Data Layer
+
+**catalog.json** - 25 products across 7 categories
+```json
+{
+  "id": "001",
+  "name": "Whole Wheat Bread",
+  "category": "Bakery",
+  "price": 3.99,
+  "tags": ["whole-grain", "healthy"]
+}
+```
+
+**recipes.json** - 10 recipes with ingredient mappings
+```json
+{
+  "name": "peanut butter sandwich",
+  "aliases": ["pb sandwich", "pbj"],
+  "ingredients": [
+    {"item_id": "001", "item_name": "Whole Wheat Bread", "quantity": 1}
+  ]
+}
+```
+
+**orders.json** - Persistent order history with tracking
+
+### Frontend (Next.js + TypeScript)
+
+- Fresh green branding (#10b981)
+- Responsive voice interface
+- Real-time connection status
+- Modern, clean design
+
+---
+
+## 📦 Project Structure
+
+```
+Food_And_Grocery_Ordering_Agent/
+├── backend/
+│   ├── data/
+│   │   ├── catalog.json       # Product catalog
+│   │   ├── recipes.json        # Recipe mappings
+│   │   └── orders.json         # Order history
+│   ├── src/
+│   │   └── agent.py           # Main agent with tools
+│   ├── .env.local              # API credentials
+│   └── pyproject.toml
+├── frontend/
+│   ├── app-config.ts           # FreshCart branding
+│   └── [Next.js app files]
+└── README.md
+```
+
+---
+
+## 🛠️ Features in Detail
+
+### Cart Management
+- ✅ Add items by name with quantities
+- ✅ Update quantities (set to 0 to remove)
+- ✅ View itemized cart with totals
+- ✅ Clear entire cart
+- ✅ Real-time price calculation
+
+### Recipe Intelligence
+- ✅ 10 pre-configured recipes
+- ✅ Alias support (e.g., "pbj" → peanut butter & jelly)
+- ✅ Automatic multi-item bundling
+- ✅ Recipes: breakfast, lunch, dinner, snacks
+
+### Product Discovery
+- ✅ Search by product name (fuzzy matching)
+- ✅ Filter by category (Dairy, Snacks, etc.)
+- ✅ Filter by dietary tags (vegan, gluten-free, etc.)
+- ✅ Combined multi-filter support
+
+### Order Management
+- ✅ Unique order ID generation
+- ✅ Timestamp tracking
+- ✅ Status progression (received → delivered)
+- ✅ Full order history
+- ✅ Smart reordering with current prices
+
+---
+
+## 🔐 Configuration
+
+Create `.env.local` in the `backend` directory:
+
+```env
+LIVEKIT_URL=ws://127.0.0.1:7880
+LIVEKIT_API_KEY=devkey
+LIVEKIT_API_SECRET=secret
+GOOGLE_API_KEY=your_google_api_key
+MURF_API_KEY=your_murf_api_key
+DEEPGRAM_API_KEY=your_deepgram_api_key
+```
+
+---
+
+## 🧪 Testing
+
+### Manual Testing Checklist
+
+- [ ] Basic cart operations (add, remove, update)
+- [ ] Recipe bundling ("ingredients for X")
+- [ ] Product search with filters
+- [ ] Complete order placement
+- [ ] Order status checking
+- [ ] Order history viewing  
+- [ ] Reordering previous orders
+- [ ] Cart total calculations
+- [ ] Multiple item management
+
+### Test Commands
+
+```python
+# In Python shell
+from src.agent import CATALOG, RECIPES
+print(f"Products: {len(CATALOG['items'])}")
+print(f"Recipes: {len(RECIPES['recipes'])}")
+```
+
+---
+
+## 📊 Metrics
+
+- **Products:** 25 items across 7 categories
+- **Recipes:** 10 meal combinations
+- **Tools:** 12 functional agent tools
+- **Response Time:** Sub-second cart operations
+- **Voice Latency:** Optimized with preemptive generation
+
+---
+
+## 🎯 Use Cases
+
+- **Quick Grocery Shopping** - "Add milk, eggs, and bread"
+- **Meal Planning** - "Get ingredients for pasta for two"
+- **Dietary Filtering** - "Show me all vegan items"
+- **Easy Reordering** - "Order what I got last week"
+- **Order Tracking** - "Where is my order?"
+- **Budget Shopping** - "Keep it under $50" (coming soon)
+
+---
+
+## 🚧 Future Enhancements
+
+- [ ] Budget constraint filtering
+- [ ] Automated status progression
+- [ ] Inventory management
+- [ ] Multi-user sessions
+- [ ] Payment integration (mock)
+- [ ] Delivery time estimation
+- [ ] Favorite items list
+- [ ] Nutritional information
+- [ ] Weekly meal planning
+
+---
+
+## 🏆 Challenge Context
+
+**Day 7 of 10** - Murf AI Voice Agent Challenge
+
+This project demonstrates:
+- ✅ Production-ready voice commerce
+- ✅ Complex state management
+- ✅ Intelligent agent tools
+- ✅ Natural conversation flow
+- ✅ Real-world e-commerce patterns
+
+---
+
+## 📝 Credits
+
+Built with:
+- [LiveKit Agents](https://livekit.io/agents) - Voice AI framework
+- [Murf Falcon](https://murf.ai/) - Ultra-fast TTS
+- [Google Gemini](https://deepmind.google/technologies/gemini/) - LLM intelligence
+- [Deepgram](https://deepgram.com/) - Speech recognition
+- [Next.js](https://nextjs.org/) - Frontend framework
+
+Part of the [Murf AI Voice Agent Challenge](https://murf.ai/)
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+---
+
+## 🤝 Contributing
+
+This is a challenge submission, but feel free to fork and extend!
+
+Ideas welcome:
+- Additional recipes
+- More product categories
+- Enhanced UI/UX
+- Additional voice commands
+
+---
+
+## 📞 Support
+
+For questions about this implementation:
+- Review the comprehensive `walkthrough.md`
+- Check conversation examples above
+- Examine the `data/` JSON files for structure
+
+---
+
+**Built with 💚 for the Murf AI Voice Agent Challenge**
+
+*#MurfAIVoiceAgentsChallenge #10DaysofAIVoiceAgents*

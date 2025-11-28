@@ -1,0 +1,267 @@
+{
+    "recipes": [
+        {
+            "name": "peanut butter sandwich",
+            "aliases": [
+                "pb sandwich",
+                "peanut butter and jelly",
+                "pbj"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "001",
+                    "item_name": "Whole Wheat Bread",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "005",
+                    "item_name": "Peanut Butter",
+                    "quantity": 1
+                }
+            ],
+            "description": "Classic peanut butter sandwich"
+        },
+        {
+            "name": "peanut butter and jelly sandwich",
+            "aliases": [
+                "pbj sandwich",
+                "pb&j"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "001",
+                    "item_name": "Whole Wheat Bread",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "005",
+                    "item_name": "Peanut Butter",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "006",
+                    "item_name": "Strawberry Jam",
+                    "quantity": 1
+                }
+            ],
+            "description": "Classic PB&J sandwich"
+        },
+        {
+            "name": "pasta for two",
+            "aliases": [
+                "pasta dinner",
+                "spaghetti for two",
+                "pasta meal"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "007",
+                    "item_name": "Pasta",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "008",
+                    "item_name": "Marinara Sauce",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "009",
+                    "item_name": "Parmesan Cheese",
+                    "quantity": 1
+                }
+            ],
+            "description": "Simple pasta dinner for two people"
+        },
+        {
+            "name": "breakfast combo",
+            "aliases": [
+                "breakfast basics",
+                "morning essentials",
+                "breakfast kit"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "002",
+                    "item_name": "Organic Eggs",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "003",
+                    "item_name": "Whole Milk",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "001",
+                    "item_name": "Whole Wheat Bread",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "017",
+                    "item_name": "Orange Juice",
+                    "quantity": 1
+                }
+            ],
+            "description": "Essential breakfast items"
+        },
+        {
+            "name": "healthy snack pack",
+            "aliases": [
+                "healthy snacks",
+                "nutritious snacks"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "016",
+                    "item_name": "Granola Bars",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "023",
+                    "item_name": "Apples",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "022",
+                    "item_name": "Bananas",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "025",
+                    "item_name": "Hummus",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "011",
+                    "item_name": "Baby Carrots",
+                    "quantity": 1
+                }
+            ],
+            "description": "Healthy snacking options"
+        },
+        {
+            "name": "salad ingredients",
+            "aliases": [
+                "salad kit",
+                "fresh salad"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "021",
+                    "item_name": "Caesar Salad Kit",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "011",
+                    "item_name": "Baby Carrots",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "012",
+                    "item_name": "Broccoli",
+                    "quantity": 1
+                }
+            ],
+            "description": "Fresh salad ingredients"
+        },
+        {
+            "name": "vegan essentials",
+            "aliases": [
+                "vegan basics",
+                "plant-based kit"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "004",
+                    "item_name": "Almond Milk",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "010",
+                    "item_name": "Brown Rice",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "012",
+                    "item_name": "Broccoli",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "025",
+                    "item_name": "Hummus",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "022",
+                    "item_name": "Bananas",
+                    "quantity": 1
+                }
+            ],
+            "description": "Essential vegan items"
+        },
+        {
+            "name": "coffee setup",
+            "aliases": [
+                "coffee essentials",
+                "morning coffee"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "018",
+                    "item_name": "Coffee Beans",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "003",
+                    "item_name": "Whole Milk",
+                    "quantity": 1
+                }
+            ],
+            "description": "Everything for your morning coffee"
+        },
+        {
+            "name": "quick meal",
+            "aliases": [
+                "easy dinner",
+                "fast meal"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "020",
+                    "item_name": "Frozen Pizza",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "021",
+                    "item_name": "Caesar Salad Kit",
+                    "quantity": 1
+                }
+            ],
+            "description": "Quick and easy meal"
+        },
+        {
+            "name": "protein pack",
+            "aliases": [
+                "high protein",
+                "protein essentials"
+            ],
+            "ingredients": [
+                {
+                    "item_id": "002",
+                    "item_name": "Organic Eggs",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "013",
+                    "item_name": "Chicken Breast",
+                    "quantity": 1
+                },
+                {
+                    "item_id": "024",
+                    "item_name": "Greek Yogurt",
+                    "quantity": 1
+                }
+            ],
+            "description": "High protein items"
+        }
+    ]
+}
