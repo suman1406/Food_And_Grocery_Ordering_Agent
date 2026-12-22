@@ -339,3 +339,9 @@ For questions about this implementation:
 **Built with 💚 for the Murf AI Voice Agent Challenge**
 
 *#MurfAIVoiceAgentsChallenge #10DaysofAIVoiceAgents*
+
+## Implementation and boundaries
+
+agent.py exposes shopping and order tools; backend/data contains catalog, recipe and order JSON.
+
+Demo catalog and local order storage; no live merchant payment, inventory or delivery integration. Use demo data only.
